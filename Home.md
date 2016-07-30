@@ -8,6 +8,7 @@ T stands for Teletext
 Stream is how VBIT delivers teletext.
 The stream is fed into raspi-teletext and the result is a teletext embedded into the composite video output of the Raspberry Pi.
 
+# Installation
 Install Rasbian from NOOBS or as directed on the Raspberry Pi site.
 Get your Pi online. If you have WiFi select that from the menu and configure that.
 * Open a console window
