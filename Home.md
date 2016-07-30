@@ -21,7 +21,7 @@ If everything goes according to plan vbit is now installed along with two sets o
 ./go
 will start the system 
 
-To choose what directory of pages vbit will use, edit the _go_ script to change the PAGESDIRECTORY variable
+To choose what directory of pages vbit will use, edit the _go_ script to change the _PAGESDIRECTORY_ variable
 For example to use the _Teefax_ pages downloaded by the install script edit the line to read `PAGESDIRECTORY=~/teletext`
 
 
