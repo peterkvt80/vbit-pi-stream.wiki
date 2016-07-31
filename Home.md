@@ -1,7 +1,7 @@
 Welcome to the vbit-pi-stream wiki!
 # What is vbit-pi-stream?
 
-It is a teletext system for Raspberry Pi.
+It is a teletext system for Raspberry Pi. If you want to relive the days of teletext on your old TV then this is for you.
 
 VBI stands for Vertical Blanking Interval
 T stands for Teletext
@@ -23,7 +23,6 @@ If everything goes according to plan vbit is now installed along with two sets o
 will start the system 
 
 To choose what directory of pages vbit will use, edit the `go` script to change the `PAGESDIRECTORY` variable
-For example to use the _Teefax_ pages downloaded by the install script edit the line to read `PAGESDIRECTORY=~/teletext`
-
-
+For example to use the _Teefax_ pages downloaded by the install script edit the line to read `PAGESDIRECTORY=~/teletext`. This installation creates two sets of pages, ~/Pages is a selection of archive pages. ~/teletext is Teefax.
+ 
 Lots more stuff to follow including configuring editing the vbit config file and configuring your own Pi.
