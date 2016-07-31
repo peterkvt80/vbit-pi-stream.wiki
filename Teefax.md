@@ -8,6 +8,7 @@ Edit `~/go.sh` to change the PAGESDIRECTORY variable to read PAGESDIRECTORY=~/te
 ## Auto start VBIT
 Installing VBIT should have included `~/vbit.sh`
 If you are using the default "pi" login you don't need to edit vbit.sh. Otherwise edit vbit.sh to change /home/pi to your new home page.
+
     cd ~
     sudo cp vbit.sh /etc/init.s
     sudo chmod 755 /etc/init.d. vbit.sh
