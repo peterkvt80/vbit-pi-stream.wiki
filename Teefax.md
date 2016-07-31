@@ -6,13 +6,12 @@ To get Teefax you need to install VBIT. Then activate two tasks, one to auto sta
 ## Auto start VBIT
 Installing VBIT should have included `~/vbit.sh`
 If you are using the default "pi" login you don't need to edit vbit.sh. Otherwise edit vbit.sh to change /home/pi to your new home page.
-    `cd ~`
 
-    `sudo cp vbit.sh /etc/init.s`
+    cd ~
+    sudo cp vbit.sh /etc/init.s
+    sudo chmod 755 /etc/init.d. vbit.sh
+    sudo update-rc vbit.sh defaults
 
-    `sudo chmod 755 /etc/init.d. vbit.sh`
-
-    `sudo update-rc vbit.sh defaults`
 ## Poll for Teefax pages every two minutes
 Edit the cron job:
     `sudo crontab -e`
