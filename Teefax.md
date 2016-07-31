@@ -7,7 +7,7 @@ To get Teefax you need to install VBIT and point it to the Teefax pages. Then ac
 Edit `~/go.sh` to change the PAGESDIRECTORY variable to read PAGESDIRECTORY=~/teletext.
 ## Auto start VBIT
 Installing VBIT should have included `~/vbit.sh`
-If you are using the default "pi" login you don't need to edit vbit.sh. Otherwise edit vbit.sh to change /home/pi to your new home page.
+If you are using the default "pi" login you don't need to edit vbit.sh. Otherwise edit vbit.sh to change /home/pi to your new home page. Then type these lines to install the startup script.
 
     cd ~
     sudo cp vbit.sh /etc/init.s
