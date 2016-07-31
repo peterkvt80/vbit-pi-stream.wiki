@@ -4,14 +4,14 @@ Teefax is a teletext service created and run by enthusiasts. VBIT can act as an 
 To get Teefax you need to install VBIT. Then activate two tasks, one to auto start VBIT and the other to poll for new pages.
 
 ## Auto start VBIT
-Installing VBIT should have included ~/vbit.sh
+Installing VBIT should have included `~/vbit.sh`
 If you are using the default "pi" login you don't need to edit vbit.sh. Otherwise edit vbit.sh to change /home/pi to your new home page.
-    cd ~
-    sudo cp vbit.sh /etc/init.s
-    sudo chmod 755 /etc/init.d. vbit.sh
-    sudo update-rc vbit.sh defaults
+    `cd ~`
+    `sudo cp vbit.sh /etc/init.s`
+    `sudo chmod 755 /etc/init.d. vbit.sh`
+    `sudo update-rc vbit.sh defaults`
 ## Poll for Teefax pages every two minutes
 Edit the cron job:
-    sudo crontab -e
+    `sudo crontab -e`
 Add this line to the end. It updates the pages every 2 minutes:
-    */2 * * * * /home/pi/updatePages.sh
+    `*/2 * * * * /home/pi/updatePages.sh`
