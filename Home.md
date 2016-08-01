@@ -19,9 +19,9 @@ Get your Pi online. Use a network cable into your router. If you have WiFi then 
 If everything goes according to plan vbit is now installed along with two sets of pages
 
 ./go
-will start the system 
+will start the system. If you have just done a new install then reboot now so that your Pi will boot in SDTV mode. 
 
 To choose what directory of pages vbit will use, edit the `go` script to change the `PAGESDIRECTORY` variable
 For example to use the _Teefax_ pages downloaded by the install script edit the line to read `PAGESDIRECTORY=~/teletext`. This installation creates two sets of pages, ~/Pages is a selection of archive pages. ~/teletext is Teefax.
  
-Lots more stuff to follow including configuring editing the vbit config file and configuring your own Pi.
+The system should be showing a selection of archive pages from ITV. To continue installing the Teefax service, please select the Teefax wiki page.
