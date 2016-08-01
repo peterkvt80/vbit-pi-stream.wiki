@@ -3,9 +3,12 @@ Welcome to the vbit-pi-stream wiki!
 
 It is a teletext system for Raspberry Pi. If you want to relive the days of teletext on your old TV then this is for you.
 
-VBI stands for Vertical Blanking Interval
-T stands for Teletext
+VBI stands for Vertical Blanking Interval, 
+
+T stands for Teletext,
+
 Stream is how VBIT delivers teletext.
+
 The stream is fed into raspi-teletext and the result is a teletext embedded into the composite video output of the Raspberry Pi.
 
 # Installation
