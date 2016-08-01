@@ -19,3 +19,5 @@ Edit the cron job:
     `sudo crontab -e`
 Add this line to the end. It updates the pages every 2 minutes:
     `*/2 * * * * /home/pi/updatePages.sh`
+## How to change the header row
+No messing with source code. It will be possible to edit a config file to do this. TBA.
