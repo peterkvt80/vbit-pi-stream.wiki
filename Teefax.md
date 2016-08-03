@@ -10,9 +10,9 @@ Installing VBIT should have included `~/vbit.sh`
 If you are using the default "pi" login you don't need to edit vbit.sh. Otherwise edit vbit.sh to change /home/pi to your new home page. Then type these lines to install the startup script.
 
     cd ~
-    sudo cp vbit.sh /etc/init.s
-    sudo chmod 755 /etc/init.d. vbit.sh
-    sudo update-rc vbit.sh defaults
+    sudo cp vbit.sh /etc/init.d
+    sudo chmod 755 /etc/init.d/vbit.sh
+    sudo update-rc.d vbit.sh defaults
 
 ## Poll for Teefax pages every two minutes
 Edit the cron job:
