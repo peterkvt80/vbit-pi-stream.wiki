@@ -24,6 +24,10 @@ If everything goes according to plan vbit is now installed along with two sets o
 ./go
 will start the system. If you have just done a new install then reboot now so that your Pi will boot in SDTV mode. 
 
+## Time offset
+Raspberry Pi uses UTC (GMT) which is not always what you want. You can set your local time. Select Menu->Preferences. Raspberry Pi Configuration. Localisation. Set Timezone. Then set Europe/London or whereever you happen to be.
+
+## Pages source
 To choose what directory of pages vbit will use, edit the `go` script to change the `PAGESDIRECTORY` variable
 For example to use the _Teefax_ pages downloaded by the install script edit the line to read `PAGESDIRECTORY=~/teletext`. This installation creates two sets of pages, ~/Pages is a selection of archive pages. ~/teletext is Teefax.
  
