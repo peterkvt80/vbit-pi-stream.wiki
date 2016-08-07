@@ -17,6 +17,7 @@ The template may contain the following substitutions for the page number and dat
 * `%H` Hours.
 * `%M` Minutes.
 * `%S` Seconds.
+
 The template may also contain teletext control codes for example alphanumeric colour. These bytes should have bit 7 set. e.g. the byte `0x83` will be interpreted as the alpha-yellow control code.
 By convention the last eight bytes of the header are used for a clock.
 
