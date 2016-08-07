@@ -32,3 +32,6 @@ To choose what directory of pages vbit will use, edit the `go` script to change 
 For example to use the _Teefax_ pages downloaded by the install script edit the line to read `PAGESDIRECTORY=~/teletext`. This installation creates two sets of pages, ~/Pages is a selection of archive pages. ~/teletext is Teefax.
  
 The system should be showing a selection of archive pages from ITV. To continue installing the Teefax service, please select the Teefax wiki page.
+
+## Service configuration
+On startup VBIT looks for a config file `vbit.conf` in the active page files directory. `example-vbit.conf` has examples of each setting to get you started and is copied to `vbit.conf` by the installation script. If no config file is found, or a setting is not specified, VBIT will use the built in default settings for the teletext service.
