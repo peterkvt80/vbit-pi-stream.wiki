@@ -3,11 +3,12 @@ VBIT may be updated from time to time. The latest version will always be on Gith
 
 Open a console and type these commands:
 
-    `cd vbit`
-    `./updatesystem`
+    cd vbit
+    ./updatesystem
 
 The next time that you start vbit the new software should run. If you have installed the vbit service you can use these commands to restart the service
-    `sudo /etc/init.d/vbit.sh stop`
-    `sudo /etc/init.d/vbit.sh start`
+
+    sudo /etc/init.d/vbit.sh stop
+    sudo /etc/init.d/vbit.sh start
 
 Warning. If you have a system that was not installed from Github then the updatesystem script will be missing or won't work. In that case the system should be re-installed. 
