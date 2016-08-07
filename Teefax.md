@@ -20,4 +20,5 @@ Edit the cron job:
 Add this line to the end. It updates the pages every 2 minutes:
     `*/2 * * * * /home/pi/updatePages.sh`
 ## How to change the header row
-No messing with source code. It will be possible to edit a config file to do this. TBA.
+The header row for the teefax service can be changed by editing the `vbit.conf` file in the `teletext` directory.
+The default file has a few examples of old broadcast header rows which you can use by un-commenting a row, or you can create your own from scratch. See the Config page for details.
