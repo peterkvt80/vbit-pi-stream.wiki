@@ -29,4 +29,4 @@ The initial page number of the teletext service may be specified using the `init
 
 The value may be either a three digit magazine and page (`MPP`), or a full magazine, page, and subcode, in the form `MPP:SSSS`. When only a three digit MPP is specified the subcode will be set to 3F7F automatically.
 
-The default initial page number setting is 100:3F7F
+The default initial page number setting is `100:3F7F`
