@@ -4,7 +4,8 @@ Teefax is a teletext service created and run by enthusiasts. VBIT can act as an 
 To get Teefax you need to install VBIT and point it to the Teefax pages. Then activate two tasks, one to auto start VBIT and the other to poll for new pages. This involves editing files that vbit has installed.
 
 ## Show Teefax pages
-Edit `~/go` to change the PAGESDIRECTORY variable to read PAGESDIRECTORY=~/teletext.
+The PAGESDIRECTORY variable in the `go` script should read PAGESDIRECTORY=$HOME/teletext. This is currently what the `getteletext` install script sets by default.
+
 ## Auto start VBIT
 Installing VBIT should have included `~/vbit.sh`
 If you are using the default "pi" login you don't need to edit vbit.sh. Otherwise edit vbit.sh to change /home/pi to your new home page. Then type these lines to install the startup script.
