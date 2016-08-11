@@ -8,7 +8,7 @@ The PAGESDIRECTORY variable in the `go` script should read PAGESDIRECTORY=$HOME/
 
 ## Auto start VBIT
 Installing VBIT should have included `~/vbit.sh`
-If you are using the default "pi" login you don't need to edit vbit.sh. Otherwise edit vbit.sh to change /home/pi to your new home page. Then type these lines to install the startup script.
+If you are using the default "pi" login you don't need to edit vbit.sh. Otherwise edit vbit.sh to change /home/pi to your actual home directory. Then type these lines to install the startup script.
 
     cd ~
     sudo cp vbit.sh /etc/init.d
