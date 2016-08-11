@@ -29,7 +29,7 @@ Raspberry Pi uses UTC (GMT) which is not always what you want. You can set your 
 
 ## Pages source
 To choose what directory of pages vbit will use, edit the `go` script to change the `PAGESDIRECTORY` variable
-For example to use the _Teefax_ pages downloaded by the install script edit the line to read `PAGESDIRECTORY=$HOME/teletext`. This installation creates two sets of pages, ~/Pages is a selection of archive pages. ~/teletext is Teefax.
+For example to use the _Teefax_ pages downloaded by the install script the line should read `PAGESDIRECTORY=$HOME/teletext`. `PAGESDIRECTORY=$HOME/Pages` for the ITV Teletext example pages.
  
 The system should be showing a selection of archive pages from ITV. To continue installing the Teefax service, please select the Teefax wiki page.
 
