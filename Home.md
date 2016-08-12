@@ -16,7 +16,7 @@ Install Rasbian from NOOBS or as directed on the Raspberry Pi site.
 Get your Pi online. Use a network cable into your router. If you have WiFi then select it from the menu and configure it with your WiFi passcode.
 * Open a console window
 * `cd ~`
-* `wget https://raw.githubusercontent.com/peterkvt80/vbit-pi-stream/master/getteletext`
+* `wget -N https://raw.githubusercontent.com/peterkvt80/vbit-pi-stream/master/getteletext`
 * `sudo chmod +x getteletext`
 * `./getteletext`
 If everything goes according to plan vbit is now installed along with two sets of pages
