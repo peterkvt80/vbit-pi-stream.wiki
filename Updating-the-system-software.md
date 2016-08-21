@@ -6,7 +6,7 @@ Open a console and type these commands:
     cd vbit
     ./updatesystem
 
-The next time that you start vbit the new software should run. If you have installed the vbit service you can use these commands to restart the service
+The next time that you start vbit the new software should run. If you have installed the vbit service as detailed in the Teefax section of the Wiki you can use these commands to restart the service
 
     sudo /etc/init.d/vbit.sh stop
     sudo /etc/init.d/vbit.sh start
