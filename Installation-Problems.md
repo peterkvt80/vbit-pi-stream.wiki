@@ -15,8 +15,9 @@ Some versions of Linux will overwrite resolv.conf so it won't work. In that case
 
 #No Text?
 What to do if you don't see any teletext?
-1) You can not use a monitor because that will allow the Pi to run in the wrong resolution. Only use a TV. If you see the VBI dots at the top of the screen and it only goes about half way across the screen then you are in high resolution mode.
-2) Can you see the Rasbian desktop? It is a giant Raspberry or a photo background? If not then try these things:
-3) The SCART switch must be set to IN
-4) The red plug should go into the Yellow socket on the SCART
-5) The TV should be set to the correct AV channel. It should show the Rasbian desktop before you switch the TV to teletext mode. 
+1. You can not use a monitor because that will allow the Pi to run in the wrong resolution. Only use a TV. If you see the VBI dots at the top of the screen and it only goes about half way across the screen then you are in high resolution mode.
+
+1. Can you see the Rasbian desktop? It is a giant Raspberry or a photo background? If not then try these things:
+1. The SCART switch must be set to IN
+1. The red plug should go into the Yellow socket on the SCART
+1. The TV should be set to the correct AV channel. It should show the Rasbian desktop before you switch the TV to teletext mode. 
