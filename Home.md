@@ -1,4 +1,10 @@
 Welcome to the vbit-pi-stream wiki!
+
+NOTE: VBIT2 supersedes vbit-pi-stream. New installations should use the instructions in the
+[VBIT2 Wiki](https://github.com/peterkvt80/vbit2/wiki)
+
+Carry on if you want to use vbit-pi-stream instead. It will still work.
+
 # What is vbit-pi-stream?
 
 It is a teletext system for Raspberry Pi. If you want to relive the days of teletext on your old TV then this is for you.
